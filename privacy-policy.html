@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>マニ車 プライバシーポリシー</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --bg-soft: #f2f3f5;
+        --surface: #ffffff;
+        --ink: #1c1f24;
+        --ink-2: #4a5058;
+        --ink-3: #6b727c;
+        --line: #dde0e4;
+        --accent: #3d4a7a;
+        --accent-ink: #2e3860;
+        --accent-soft: #eceef5;
+        --gold: #9a7b2d;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #131519;
+          --bg-soft: #1a1d22;
+          --surface: #1a1d22;
+          --ink: #eceef1;
+          --ink-2: #b9bec7;
+          --ink-3: #8f959f;
+          --line: #2c3038;
+          --accent: #9aa8d8;
+          --accent-ink: #c3cbee;
+          --accent-soft: #22263a;
+          --gold: #c9a959;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, "Noto Sans JP", "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-size: 17px;
+        line-height: 1.85;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 28px 20px 56px;
+      }
+      /* ---------- Header ---------- */
+      .app-line {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 6px 12px;
+        font-size: 14px;
+        color: var(--ink-3);
+        margin-bottom: 10px;
+      }
+      .app-line .pkg {
+        font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 13px;
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.35;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        margin: 0 0 6px;
+      }
+      .subtitle {
+        font-size: 15px;
+        color: var(--ink-2);
+        margin: 0 0 22px;
+      }
+      .meta {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 14px 0;
+        margin-bottom: 26px;
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 4px 20px;
+        font-size: 15px;
+      }
+      .meta dt { color: var(--ink-3); white-space: nowrap; }
+      .meta dd { margin: 0; color: var(--ink); }
+      /* ---------- Summary ---------- */
+      .summary {
+        background: var(--accent-soft);
+        border-radius: 12px;
+        padding: 20px 22px 18px;
+        margin-bottom: 34px;
+      }
+      .summary p.lead {
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--accent-ink);
+        line-height: 1.6;
+        margin: 0 0 12px;
+      }
+      .summary ul {
+        margin: 0;
+        padding-left: 1.3em;
+        color: var(--ink);
+        font-size: 16px;
+      }
+      .summary li { margin: 5px 0; }
+      .summary li::marker { color: var(--accent); }
+      /* ---------- Body text ---------- */
+      .intro { color: var(--ink); margin: 0 0 30px; }
+      section { margin-bottom: 34px; }
+      h2 {
+        font-size: 20px;
+        line-height: 1.5;
+        font-weight: 700;
+        margin: 0 0 10px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid var(--accent);
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      h2 .no {
+        color: var(--accent);
+        font-size: 17px;
+        font-weight: 700;
+        flex-shrink: 0;
+      }
+      section p { margin: 0 0 12px; }
+      section p:last-child { margin-bottom: 0; }
+      section ul {
+        margin: 6px 0 12px;
+        padding-left: 1.35em;
+      }
+      section li { margin: 6px 0; }
+      section li::marker { color: var(--ink-3); }
+      strong { font-weight: 700; }
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a.mail {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 2px 4px;
+        font-weight: 600;
+        word-break: break-all;
+      }
+      .note {
+        background: var(--bg-soft);
+        border-radius: 10px;
+        padding: 14px 18px;
+        font-size: 15.5px;
+        color: var(--ink-2);
+        margin-top: 12px;
+      }
+      .note p { margin: 0; }
+      /* ---------- Language divider ---------- */
+      .lang-divider {
+        margin: 52px 0 36px;
+        text-align: center;
+        color: var(--ink-3);
+        font-size: 14px;
+        letter-spacing: 0.14em;
+      }
+      .lang-divider::before,
+      .lang-divider::after {
+        content: "";
+        display: block;
+        border-top: 1px solid var(--line);
+        margin: 0 auto;
+        max-width: 100%;
+      }
+      .lang-divider span {
+        display: inline-block;
+        padding: 10px 4px 0;
+      }
+      .lang-divider::before { margin-bottom: 2px; }
+      .lang-divider::after { display: none; }
+      .en h1 { font-size: 28px; }
+      .en { font-size: 16.5px; }
+      /* ---------- Footer ---------- */
+      footer {
+        margin-top: 48px;
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        font-size: 14.5px;
+        color: var(--ink-3);
+      }
+      footer p { margin: 4px 0; }
+      .lang-nav {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 24px;
+      }
+      .lang-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 6px 16px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        color: var(--ink);
+        background: var(--surface);
+      }
+      @media (max-width: 480px) {
+        body { font-size: 16.5px; }
+        .wrap { padding: 22px 18px 48px; }
+        h1 { font-size: 26px; }
+        .en h1 { font-size: 24px; }
+        h2 { font-size: 18.5px; }
+        .summary { padding: 18px 18px 16px; }
+        .meta { grid-template-columns: 1fr; gap: 0; }
+        .meta dt { margin-top: 8px; }
+        .meta dt:first-child { margin-top: 0; }
+      }
+      @media print {
+        body { font-size: 12pt; }
+        .lang-nav { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+
+      <nav class="lang-nav" aria-label="言語切り替え">
+        <a href="#japanese">日本語</a>
+        <a href="#english">English</a>
+      </nav>
+
+      <!-- ================= 日本語 ================= -->
+      <article id="japanese" lang="ja">
+        <p class="app-line">
+          <span>アプリ「マニ車」</span>
+          <span class="pkg">jp.nekopoke.maniwheel</span>
+        </p>
+        <h1>プライバシーポリシー</h1>
+        <p class="subtitle">本アプリにおける利用者の情報の取り扱いについて</p>
+
+        <dl class="meta">
+          <dt>運営者</dt>
+          <dd>一般社団法人みんなの街</dd>
+          <dt>対象アプリ</dt>
+          <dd>マニ車（jp.nekopoke.maniwheel）</dd>
+          <dt>制定日</dt>
+          <dd>2027年1月1日</dd>
+        </dl>
+
+        <div class="summary">
+          <p class="lead">本アプリは、個人情報を収集しません。</p>
+          <ul>
+            <li>アカウント登録はなく、氏名やメールアドレスなどを入力する欄もありません。</li>
+            <li>回数の記録は、お使いの端末の中にだけ保存され、外へ送られることはありません。</li>
+            <li>広告は表示せず、広告IDも使いません。</li>
+          </ul>
+        </div>
+
+        <p class="intro">
+          一般社団法人みんなの街（以下「当法人」といいます）は、スマートフォンアプリ「マニ車」（以下「本アプリ」といいます）における利用者の情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます）を定めます。
+        </p>
+
+        <section>
+          <h2><span class="no">1</span>収集する情報について</h2>
+          <p>本アプリは、<strong>個人情報を収集しません。</strong></p>
+          <ul>
+            <li>アカウント登録は必要ありません。</li>
+            <li>氏名、メールアドレス、電話番号などを入力する欄はありません。</li>
+            <li>位置情報、連絡先、写真、財務情報（クレジットカード情報など）は取得しません。</li>
+            <li>広告は表示しません。広告IDも使用しません。</li>
+          </ul>
+          <p>本アプリのご利用にあたって、当法人が利用者を特定できる情報を取得することはありません。ただし、不具合が起きた場合の技術情報の送信については、第3項をご覧ください。</p>
+        </section>
+
+        <section>
+          <h2><span class="no">2</span>回数の記録について</h2>
+          <p>本アプリで数えた回数は、<strong>お使いの端末の中にだけ保存</strong>されます。</p>
+          <ul>
+            <li>マニ車の回転数</li>
+            <li>数珠のカウント</li>
+            <li>今日の回数と、これまでの合計回数</li>
+          </ul>
+          <p>これらの記録が外部のサーバーへ送られることはありません。当法人を含め、第三者が見ることもできません。</p>
+          <div class="note">
+            <p>本アプリを削除（アンインストール）すると、記録も一緒に消えます。消えた記録を元に戻すことはできませんので、ご了承ください。</p>
+          </div>
+        </section>
+
+        <section>
+          <h2><span class="no">3</span>不具合が起きた時の情報送信について</h2>
+          <p>本アプリで不具合（エラー）が起きた時は、不具合を直すために、<strong>エラーの技術情報だけ</strong>が不具合受信サービス「Sentry」へ送られます。</p>
+          <p>送られるのは、次のような技術情報です。</p>
+          <ul>
+            <li>エラーの内容と、起きた場所</li>
+            <li>アプリのバージョンなど、動作に関する情報</li>
+          </ul>
+          <p>個人を特定する情報は送らない設定にしています。送信の前に、利用者に関する情報、ヘッダー、Cookieは取り除かれます。</p>
+          <p>送られた情報は、不具合の修正と本アプリの品質向上のためだけに使います。</p>
+        </section>
+
+        <section>
+          <h2><span class="no">4</span>第三者への提供について</h2>
+          <p>当法人は、利用者の情報を第三者へ販売したり、提供したりすることはありません。</p>
+          <p>例外は、第3項の不具合情報のSentryへの送信だけです。それ以外の目的で情報を外部へ送ることはありません。</p>
+        </section>
+
+        <section>
+          <h2><span class="no">5</span>お問い合わせ先</h2>
+          <p>本ポリシーや本アプリに関するお問い合わせは、下記までお願いします。</p>
+          <p>
+            一般社団法人みんなの街<br />
+            メール：<a class="mail" href="mailto:info@nekopoke.jp">info@nekopoke.jp</a>
+          </p>
+        </section>
+
+        <section>
+          <h2><span class="no">6</span>本ポリシーの改定について</h2>
+          <p>本ポリシーを改定する時は、このページでお知らせします。改定後の内容は、このページに掲載した時点から効力を持ちます。</p>
+        </section>
+      </article>
+
+      <div class="lang-divider" aria-hidden="true"><span>ENGLISH</span></div>
+
+      <!-- ================= English ================= -->
+      <article id="english" class="en" lang="en">
+        <p class="app-line">
+          <span>Mani Wheel App</span>
+          <span class="pkg">jp.nekopoke.maniwheel</span>
+        </p>
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">How this app handles your information</p>
+
+        <dl class="meta">
+          <dt>Operator</dt>
+          <dd>Minnanomachi General Incorporated Association</dd>
+          <dt>App</dt>
+          <dd>Mani Wheel (jp.nekopoke.maniwheel)</dd>
+          <dt>Effective date</dt>
+          <dd>January 1, 2027</dd>
+        </dl>
+
+        <div class="summary">
+          <p class="lead">This app does not collect personal information.</p>
+          <ul>
+            <li>There is no account registration, and no field asks for your name or email address.</li>
+            <li>Your counts are stored only on your device and are never sent anywhere.</li>
+            <li>The app shows no ads and does not use an advertising ID.</li>
+          </ul>
+        </div>
+
+        <p class="intro">
+          Minnanomachi General Incorporated Association (&ldquo;we&rdquo;) sets out this Privacy Policy for the smartphone app &ldquo;Mani Wheel&rdquo; (the &ldquo;App&rdquo;) as follows.
+        </p>
+
+        <section>
+          <h2><span class="no">1</span>Information We Collect</h2>
+          <p>The App <strong>does not collect personal information</strong>.</p>
+          <ul>
+            <li>No account registration is required.</li>
+            <li>There are no fields for entering your name, email address, phone number, or similar details.</li>
+            <li>The App does not access your location, contacts, photos, or financial information (such as credit card details).</li>
+            <li>The App shows no advertisements and does not use an advertising ID.</li>
+          </ul>
+          <p>We obtain no information that can identify you when you use the App. For the technical information sent when an error occurs, please see Section 3.</p>
+        </section>
+
+        <section>
+          <h2><span class="no">2</span>Your Count Records</h2>
+          <p>The counts you make in the App are <strong>stored only on your device</strong>:</p>
+          <ul>
+            <li>The number of prayer wheel rotations</li>
+            <li>Your prayer bead (mala) counts</li>
+            <li>Today&rsquo;s count and your total count</li>
+          </ul>
+          <p>These records are never sent to an external server, and no third party &mdash; including us &mdash; can view them.</p>
+          <div class="note">
+            <p>If you delete (uninstall) the App, these records are deleted together with it and cannot be restored.</p>
+          </div>
+        </section>
+
+        <section>
+          <h2><span class="no">3</span>Error Reports</h2>
+          <p>If an error occurs in the App, <strong>technical error information only</strong> is sent to Sentry, a crash and error reporting service, so that we can fix the problem.</p>
+          <p>The information sent is limited to technical details such as:</p>
+          <ul>
+            <li>The content of the error and where it occurred</li>
+            <li>The app version and other operational details</li>
+          </ul>
+          <p>The App is configured so that no personally identifying information is sent. Before transmission, user information, headers, and cookies are removed.</p>
+          <p>Information sent in this way is used only to fix errors and improve the quality of the App.</p>
+        </section>
+
+        <section>
+          <h2><span class="no">4</span>Sharing with Third Parties</h2>
+          <p>We do not sell or provide user information to third parties.</p>
+          <p>The only exception is the error information sent to Sentry as described in Section 3. No information is sent externally for any other purpose.</p>
+        </section>
+
+        <section>
+          <h2><span class="no">5</span>Contact Us</h2>
+          <p>For questions about this Policy or the App, please contact us at:</p>
+          <p>
+            Minnanomachi General Incorporated Association<br />
+            Email: <a class="mail" href="mailto:info@nekopoke.jp">info@nekopoke.jp</a>
+          </p>
+        </section>
+
+        <section>
+          <h2><span class="no">6</span>Changes to This Policy</h2>
+          <p>If we revise this Policy, we will announce the changes on this page. The revised Policy takes effect when it is posted on this page.</p>
+        </section>
+      </article>
+
+      <footer>
+        <p>制定日：2027年1月1日 ／ Effective January 1, 2027</p>
+        <p>一般社団法人みんなの街 ／ Minnanomachi General Incorporated Association</p>
+      </footer>
+
+    </main>
+  </body>
+</html>
